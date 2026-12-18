@@ -24,6 +24,7 @@ export type Database = {
           weight: number
           word: string
         }
+        ComputedFields: never
         Insert: {
           last_manifold?: string | null
           last_used?: string
@@ -53,15 +54,16 @@ export type Database = {
           loopiness: number
           manifold: string
           pressure: number
-          role_words: Json
+          role_words: NonNullable<Json>
           session_id: string
-          shape: Json
+          shape: NonNullable<Json>
           stability: number
           strength: number
           uses: number
           walk_index: number
           watch: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           divergence?: number
@@ -70,9 +72,9 @@ export type Database = {
           loopiness?: number
           manifold: string
           pressure?: number
-          role_words?: Json
+          role_words?: NonNullable<Json>
           session_id: string
-          shape?: Json
+          shape?: NonNullable<Json>
           stability?: number
           strength?: number
           uses?: number
@@ -87,9 +89,9 @@ export type Database = {
           loopiness?: number
           manifold?: string
           pressure?: number
-          role_words?: Json
+          role_words?: NonNullable<Json>
           session_id?: string
-          shape?: Json
+          shape?: NonNullable<Json>
           stability?: number
           strength?: number
           uses?: number
@@ -103,16 +105,17 @@ export type Database = {
           created_at: string
           loss: number
           session_id: string
-          state: Json
+          state: NonNullable<Json>
           steps: number
           updated_at: string
           vocab_size: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           loss?: number
           session_id: string
-          state?: Json
+          state?: NonNullable<Json>
           steps?: number
           updated_at?: string
           vocab_size?: number
@@ -121,7 +124,7 @@ export type Database = {
           created_at?: string
           loss?: number
           session_id?: string
-          state?: Json
+          state?: NonNullable<Json>
           steps?: number
           updated_at?: string
           vocab_size?: number
@@ -137,6 +140,7 @@ export type Database = {
           manifold: string | null
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -165,6 +169,7 @@ export type Database = {
           weight: number
           word: string
         }
+        ComputedFields: never
         Insert: {
           last_manifold?: string | null
           last_used?: string
@@ -197,6 +202,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body?: string
           category?: string
@@ -232,6 +238,7 @@ export type Database = {
           source: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -263,6 +270,7 @@ export type Database = {
           session_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -296,6 +304,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -335,6 +344,7 @@ export type Database = {
           updated_at: string
           weight: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           next: string
@@ -360,6 +370,7 @@ export type Database = {
           word_a: string
           word_b: string
         }
+        ComputedFields: never
         Insert: {
           updated_at?: string
           weight?: number
@@ -384,6 +395,7 @@ export type Database = {
           role: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -415,6 +427,7 @@ export type Database = {
           signature: string
           uses: number
         }
+        ComputedFields: never
         Insert: {
           first_seen?: string
           id?: string
@@ -444,6 +457,7 @@ export type Database = {
           word_a: string
           word_b: string
         }
+        ComputedFields: never
         Insert: {
           updated_at?: string
           weight?: number
@@ -471,6 +485,7 @@ export type Database = {
           slug: string
           text: string
         }
+        ComputedFields: never
         Insert: {
           breath?: string
           color?: string
@@ -506,6 +521,7 @@ export type Database = {
           session_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           held?: boolean
