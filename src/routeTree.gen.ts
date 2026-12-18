@@ -9,37 +9,27 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SystemRouteImport } from './routes/system'
-import { Route as SpecRouteImport } from './routes/spec'
-import { Route as ProgMoRouteImport } from './routes/prog-mo'
-import { Route as MohiniRouteImport } from './routes/mohini'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ApiUnlockRouteImport } from './routes/api/unlock'
-import { Route as ApiTasksRouteImport } from './routes/api/tasks'
-import { Route as ApiSongsRouteImport } from './routes/api/songs'
-import { Route as ApiShitpostsRouteImport } from './routes/api/shitposts'
-import { Route as ApiRemembersRouteImport } from './routes/api/remembers'
-import { Route as ApiProgMoManifoldRouteImport } from './routes/api/prog-mo-manifold'
-import { Route as ApiProgMoRouteImport } from './routes/api/prog-mo'
-import { Route as ApiNotesRouteImport } from './routes/api/notes'
-import { Route as ApiMemoryRouteImport } from './routes/api/memory'
+import { Route as MohiniRouteImport } from './routes/mohini'
+import { Route as ProgMoRouteImport } from './routes/prog-mo'
+import { Route as SpecRouteImport } from './routes/spec'
+import { Route as SystemRouteImport } from './routes/system'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
-import { Route as ApiPublicMohiniRouteImport } from './routes/api/public/mohini'
+import { Route as ApiMemoryRouteImport } from './routes/api/memory'
+import { Route as ApiNotesRouteImport } from './routes/api/notes'
+import { Route as ApiProgMoRouteImport } from './routes/api/prog-mo'
+import { Route as ApiProgMoManifoldRouteImport } from './routes/api/prog-mo-manifold'
+import { Route as ApiRemembersRouteImport } from './routes/api/remembers'
+import { Route as ApiShitpostsRouteImport } from './routes/api/shitposts'
+import { Route as ApiSongsRouteImport } from './routes/api/songs'
+import { Route as ApiTasksRouteImport } from './routes/api/tasks'
+import { Route as ApiUnlockRouteImport } from './routes/api/unlock'
 import { Route as ApiPublicMoRouteImport } from './routes/api/public/mo'
+import { Route as ApiPublicMohiniRouteImport } from './routes/api/public/mohini'
 
-const SystemRoute = SystemRouteImport.update({
-  id: '/system',
-  path: '/system',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SpecRoute = SpecRouteImport.update({
-  id: '/spec',
-  path: '/spec',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProgMoRoute = ProgMoRouteImport.update({
-  id: '/prog-mo',
-  path: '/prog-mo',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MohiniRoute = MohiniRouteImport.update({
@@ -47,54 +37,19 @@ const MohiniRoute = MohiniRouteImport.update({
   path: '/mohini',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ProgMoRoute = ProgMoRouteImport.update({
+  id: '/prog-mo',
+  path: '/prog-mo',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiUnlockRoute = ApiUnlockRouteImport.update({
-  id: '/api/unlock',
-  path: '/api/unlock',
+const SpecRoute = SpecRouteImport.update({
+  id: '/spec',
+  path: '/spec',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiTasksRoute = ApiTasksRouteImport.update({
-  id: '/api/tasks',
-  path: '/api/tasks',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiSongsRoute = ApiSongsRouteImport.update({
-  id: '/api/songs',
-  path: '/api/songs',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiShitpostsRoute = ApiShitpostsRouteImport.update({
-  id: '/api/shitposts',
-  path: '/api/shitposts',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiRemembersRoute = ApiRemembersRouteImport.update({
-  id: '/api/remembers',
-  path: '/api/remembers',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiProgMoManifoldRoute = ApiProgMoManifoldRouteImport.update({
-  id: '/api/prog-mo-manifold',
-  path: '/api/prog-mo-manifold',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiProgMoRoute = ApiProgMoRouteImport.update({
-  id: '/api/prog-mo',
-  path: '/api/prog-mo',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiNotesRoute = ApiNotesRouteImport.update({
-  id: '/api/notes',
-  path: '/api/notes',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiMemoryRoute = ApiMemoryRouteImport.update({
-  id: '/api/memory',
-  path: '/api/memory',
+const SystemRoute = SystemRouteImport.update({
+  id: '/system',
+  path: '/system',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiChatRoute = ApiChatRouteImport.update({
@@ -102,14 +57,59 @@ const ApiChatRoute = ApiChatRouteImport.update({
   path: '/api/chat',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicMohiniRoute = ApiPublicMohiniRouteImport.update({
-  id: '/api/public/mohini',
-  path: '/api/public/mohini',
+const ApiMemoryRoute = ApiMemoryRouteImport.update({
+  id: '/api/memory',
+  path: '/api/memory',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiNotesRoute = ApiNotesRouteImport.update({
+  id: '/api/notes',
+  path: '/api/notes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiProgMoRoute = ApiProgMoRouteImport.update({
+  id: '/api/prog-mo',
+  path: '/api/prog-mo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiProgMoManifoldRoute = ApiProgMoManifoldRouteImport.update({
+  id: '/api/prog-mo-manifold',
+  path: '/api/prog-mo-manifold',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiRemembersRoute = ApiRemembersRouteImport.update({
+  id: '/api/remembers',
+  path: '/api/remembers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiShitpostsRoute = ApiShitpostsRouteImport.update({
+  id: '/api/shitposts',
+  path: '/api/shitposts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSongsRoute = ApiSongsRouteImport.update({
+  id: '/api/songs',
+  path: '/api/songs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTasksRoute = ApiTasksRouteImport.update({
+  id: '/api/tasks',
+  path: '/api/tasks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiUnlockRoute = ApiUnlockRouteImport.update({
+  id: '/api/unlock',
+  path: '/api/unlock',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicMoRoute = ApiPublicMoRouteImport.update({
   id: '/api/public/mo',
   path: '/api/public/mo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicMohiniRoute = ApiPublicMohiniRouteImport.update({
+  id: '/api/public/mohini',
+  path: '/api/public/mohini',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -253,25 +253,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/system': {
-      id: '/system'
-      path: '/system'
-      fullPath: '/system'
-      preLoaderRoute: typeof SystemRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/spec': {
-      id: '/spec'
-      path: '/spec'
-      fullPath: '/spec'
-      preLoaderRoute: typeof SpecRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/prog-mo': {
-      id: '/prog-mo'
-      path: '/prog-mo'
-      fullPath: '/prog-mo'
-      preLoaderRoute: typeof ProgMoRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mohini': {
@@ -281,74 +267,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MohiniRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/prog-mo': {
+      id: '/prog-mo'
+      path: '/prog-mo'
+      fullPath: '/prog-mo'
+      preLoaderRoute: typeof ProgMoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/unlock': {
-      id: '/api/unlock'
-      path: '/api/unlock'
-      fullPath: '/api/unlock'
-      preLoaderRoute: typeof ApiUnlockRouteImport
+    '/spec': {
+      id: '/spec'
+      path: '/spec'
+      fullPath: '/spec'
+      preLoaderRoute: typeof SpecRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/tasks': {
-      id: '/api/tasks'
-      path: '/api/tasks'
-      fullPath: '/api/tasks'
-      preLoaderRoute: typeof ApiTasksRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/songs': {
-      id: '/api/songs'
-      path: '/api/songs'
-      fullPath: '/api/songs'
-      preLoaderRoute: typeof ApiSongsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/shitposts': {
-      id: '/api/shitposts'
-      path: '/api/shitposts'
-      fullPath: '/api/shitposts'
-      preLoaderRoute: typeof ApiShitpostsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/remembers': {
-      id: '/api/remembers'
-      path: '/api/remembers'
-      fullPath: '/api/remembers'
-      preLoaderRoute: typeof ApiRemembersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/prog-mo-manifold': {
-      id: '/api/prog-mo-manifold'
-      path: '/api/prog-mo-manifold'
-      fullPath: '/api/prog-mo-manifold'
-      preLoaderRoute: typeof ApiProgMoManifoldRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/prog-mo': {
-      id: '/api/prog-mo'
-      path: '/api/prog-mo'
-      fullPath: '/api/prog-mo'
-      preLoaderRoute: typeof ApiProgMoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/notes': {
-      id: '/api/notes'
-      path: '/api/notes'
-      fullPath: '/api/notes'
-      preLoaderRoute: typeof ApiNotesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/memory': {
-      id: '/api/memory'
-      path: '/api/memory'
-      fullPath: '/api/memory'
-      preLoaderRoute: typeof ApiMemoryRouteImport
+    '/system': {
+      id: '/system'
+      path: '/system'
+      fullPath: '/system'
+      preLoaderRoute: typeof SystemRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/chat': {
@@ -358,11 +295,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiChatRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/mohini': {
-      id: '/api/public/mohini'
-      path: '/api/public/mohini'
-      fullPath: '/api/public/mohini'
-      preLoaderRoute: typeof ApiPublicMohiniRouteImport
+    '/api/memory': {
+      id: '/api/memory'
+      path: '/api/memory'
+      fullPath: '/api/memory'
+      preLoaderRoute: typeof ApiMemoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/notes': {
+      id: '/api/notes'
+      path: '/api/notes'
+      fullPath: '/api/notes'
+      preLoaderRoute: typeof ApiNotesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/prog-mo': {
+      id: '/api/prog-mo'
+      path: '/api/prog-mo'
+      fullPath: '/api/prog-mo'
+      preLoaderRoute: typeof ApiProgMoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/prog-mo-manifold': {
+      id: '/api/prog-mo-manifold'
+      path: '/api/prog-mo-manifold'
+      fullPath: '/api/prog-mo-manifold'
+      preLoaderRoute: typeof ApiProgMoManifoldRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/remembers': {
+      id: '/api/remembers'
+      path: '/api/remembers'
+      fullPath: '/api/remembers'
+      preLoaderRoute: typeof ApiRemembersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/shitposts': {
+      id: '/api/shitposts'
+      path: '/api/shitposts'
+      fullPath: '/api/shitposts'
+      preLoaderRoute: typeof ApiShitpostsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/songs': {
+      id: '/api/songs'
+      path: '/api/songs'
+      fullPath: '/api/songs'
+      preLoaderRoute: typeof ApiSongsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/tasks': {
+      id: '/api/tasks'
+      path: '/api/tasks'
+      fullPath: '/api/tasks'
+      preLoaderRoute: typeof ApiTasksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/unlock': {
+      id: '/api/unlock'
+      path: '/api/unlock'
+      fullPath: '/api/unlock'
+      preLoaderRoute: typeof ApiUnlockRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/mo': {
@@ -370,6 +363,13 @@ declare module '@tanstack/react-router' {
       path: '/api/public/mo'
       fullPath: '/api/public/mo'
       preLoaderRoute: typeof ApiPublicMoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/mohini': {
+      id: '/api/public/mohini'
+      path: '/api/public/mohini'
+      fullPath: '/api/public/mohini'
+      preLoaderRoute: typeof ApiPublicMohiniRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
